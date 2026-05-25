@@ -1,0 +1,129 @@
+nav {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+nav a {
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-decoration: none;
+  color: black;
+}
+
+nav a.active {
+  background: black;
+  color: white;
+}
+
+.message-board {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 8px 20px 40px;
+}
+
+.message-board-header h1 {
+  margin: 0 0 8px;
+}
+
+.message-board-header p {
+  margin: 0 0 24px;
+  color: #666;
+}
+
+.message-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.message-form h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.message-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.message-form input,
+.message-form textarea,
+.message-card input,
+.message-card textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.message-form button,
+.message-actions button {
+  align-self: flex-start;
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font: inherit;
+}
+
+.message-form button:hover,
+.message-actions button:hover {
+  border-color: black;
+}
+
+.message-filters {
+  margin-bottom: 20px;
+}
+
+.message-filters select {
+  margin-left: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.message-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.message-card {
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+}
+
+.message-username {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.message-text {
+  margin: 0 0 12px;
+  white-space: pre-wrap;
+}
+
+.message-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.status-message {
+  margin: 0;
+  color: #666;
+}
+
+.error-message {
+  color: #b00020;
+}
